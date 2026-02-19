@@ -1,0 +1,798 @@
+# WDISeries.csv
+
+# Categorização das Séries - WDISeries.csv
+
+## Environment: Agricultural Production
+
++---------------------+---------------------------------------------------------------+
+| Series Code         | Indicator Name                                                |
++=====================+===============================================================+
+| `AG.CON.FERT.PT.ZS` | Fertilizer consumption (% of fertilizer production)           |
++---------------------+---------------------------------------------------------------+
+| `AG.CON.FERT.ZS`    | Fertilizer consumption (kilograms per hectare of arable land) |
++---------------------+---------------------------------------------------------------+
+| `AG.LND.CREL.HA`    | Land under cereal production (hectares)                       |
++---------------------+---------------------------------------------------------------+
+| `AG.PRD.CREL.MT`    | Cereal production (metric tons)                               |
++---------------------+---------------------------------------------------------------+
+| `AG.PRD.CROP.XD`    | Crop production index (2014-2016 = 100)                       |
++---------------------+---------------------------------------------------------------+
+| `AG.PRD.FOOD.XD`    | Food production index (2014-2016 = 100)                       |
++---------------------+---------------------------------------------------------------+
+| `AG.PRD.LVSK.XD`    | Livestock production index (2014-2016 = 100)                  |
++---------------------+---------------------------------------------------------------+
+| `AG.YLD.CREL.KG`    | Cereal yield (kg per hectare)                                 |
++---------------------+---------------------------------------------------------------+
+
+## Environment: Land Use
+
++---------------------+--------------------------------------------------------------------------+
+| Series Code         | Indicator Name                                                           |
++=====================+==========================================================================+
+| `AG.LND.AGRI.K2`    | Agricultural land (sq. km)                                               |
++---------------------+--------------------------------------------------------------------------+
+| `AG.LND.AGRI.ZS`    | Agricultural land (% of land area)                                       |
++---------------------+--------------------------------------------------------------------------+
+| `AG.LND.ARBL.HA`    | Arable land (hectares)                                                   |
++---------------------+--------------------------------------------------------------------------+
+| `AG.LND.ARBL.HA.PC` | Arable land (hectares per person)                                        |
++---------------------+--------------------------------------------------------------------------+
+| `AG.LND.ARBL.ZS`    | Arable land (% of land area)                                             |
++---------------------+--------------------------------------------------------------------------+
+| `AG.LND.CROP.ZS`    | Permanent cropland (% of land area)                                      |
++---------------------+--------------------------------------------------------------------------+
+| `AG.LND.EL5M.RU.K2` | Rural land area where elevation is below 5 meters (sq. km)               |
++---------------------+--------------------------------------------------------------------------+
+| `AG.LND.EL5M.RU.ZS` | Rural land area where elevation is below 5 meters (% of total land area) |
++---------------------+--------------------------------------------------------------------------+
+| `AG.LND.EL5M.UR.K2` | Urban land area where elevation is below 5 meters (sq. km)               |
++---------------------+--------------------------------------------------------------------------+
+| `AG.LND.EL5M.UR.ZS` | Urban land area where elevation is below 5 meters (% of total land area) |
++---------------------+--------------------------------------------------------------------------+
+| `AG.LND.EL5M.ZS`    | Land area where elevation is below 5 meters (% of total land area)       |
++---------------------+--------------------------------------------------------------------------+
+| `AG.LND.FRST.K2`    | Forest area (sq. km)                                                     |
++---------------------+--------------------------------------------------------------------------+
+| `AG.LND.FRST.ZS`    | Forest area (% of land area)                                             |
++---------------------+--------------------------------------------------------------------------+
+| `AG.LND.IRIG.AG.ZS` | Agricultural irrigated land (% of total agricultural land)               |
++---------------------+--------------------------------------------------------------------------+
+| `AG.LND.PRCP.MM`    | Average precipitation in depth (mm per year)                             |
++---------------------+--------------------------------------------------------------------------+
+| `AG.LND.TOTL.K2`    | Land area (sq. km)                                                       |
++---------------------+--------------------------------------------------------------------------+
+| `AG.LND.TOTL.RU.K2` | Rural land area (sq. km)                                                 |
++---------------------+--------------------------------------------------------------------------+
+| `AG.LND.TOTL.UR.K2` | Urban land area (sq. km)                                                 |
++---------------------+--------------------------------------------------------------------------+
+| `AG.SRF.TOTL.K2`    | Surface area (sq. km)                                                    |
++---------------------+--------------------------------------------------------------------------+
+
+## Economic Policy & Debt: Balance of Payments
+
+### Current Account: Goods, Services & Income
+
++---------------------+---------------------------------------------------------------------------------------+
+| Series Code         | Indicator Name                                                                        |
++=====================+=======================================================================================+
+| `BG.GSR.NFSV.GD.ZS` | Trade in services (% of GDP)                                                          |
++---------------------+---------------------------------------------------------------------------------------+
+| `BM.GSR.CMCP.ZS`    | Communications, computer, etc. (% of service imports, BoP)                            |
++---------------------+---------------------------------------------------------------------------------------+
+| `BM.GSR.FCTY.CD`    | Primary income payments (BoP, current U\$)                                            |
+|                     |                                                                                       |
+| `BM.GSR.GNFS.CD`    | Imports of goods and services (current US\$, BoP) \|                                  |
++---------------------+---------------------------------------------------------------------------------------+
+| `BM.GSR.INSF.ZS`    | Insurance and financial services (% of service imports, BoP)                          |
++---------------------+---------------------------------------------------------------------------------------+
+| `BM.GSR.MRCH.CD`    | Goods imports (current US$, BoP) |                                                    |
+|                     | | `BM.GSR.NFSV.CD` | Service imports (current US$, BoP)                               |
++---------------------+---------------------------------------------------------------------------------------+
+| `BM.GSR.ROYL.CD`    | Charges for the use of intellectual property, payments (BoP, current US$) |           |
+|                     | | `BM.GSR.TOTL.CD` | Imports of goods, services and primary income (current US$, BoP) |
++---------------------+---------------------------------------------------------------------------------------+
+| `BM.GSR.TRAN.ZS`    | Transport services (% of service imports, BoP)                                        |
++---------------------+---------------------------------------------------------------------------------------+
+| `BM.GSR.TRVL.ZS`    | Travel services (% of service imports, BoP)                                           |
++---------------------+---------------------------------------------------------------------------------------+
+| `BX.GSR.CMCP.ZS`    | Communications, computer, etc. (% of service exports, BoP)                            |
++---------------------+---------------------------------------------------------------------------------------+
+| `BX.GSR.FCTY.CD`    | Primary income receipts (BoP, current US$) |                                          |
+|                     | | `BX.GSR.GNFS.CD` | Exports of goods and services (current US$, BoP)                 |
++---------------------+---------------------------------------------------------------------------------------+
+| `BX.GSR.INSF.ZS`    | Insurance and financial services (% of service exports, BoP)                          |
++---------------------+---------------------------------------------------------------------------------------+
+| `BX.GSR.MRCH.CD`    | Goods exports (current US$, BoP) |                                                    |
+|                     | | `BX.GSR.NFSV.CD` | Service exports (current US$, BoP)                               |
++---------------------+---------------------------------------------------------------------------------------+
+| `BX.GSR.ROYL.CD`    | Charges for the use of intellectual property, receipts (BoP, current US$) |           |
+|                     | | `BX.GSR.TOTL.CD` | Exports of goods, services and primary income (current US$, BoP) |
++---------------------+---------------------------------------------------------------------------------------+
+| `BX.GSR.TRAN.ZS`    | Transport services (% of service exports, BoP)                                        |
++---------------------+---------------------------------------------------------------------------------------+
+| `BX.GSR.TRVL.ZS`    | Travel services (% of service exports, BoP)                                           |
++---------------------+---------------------------------------------------------------------------------------+
+
+### Current Account: Balances
+
++------------------+-------------------------------------------------------------------------+
+| Series Code      | Indicator Name                                                          |
++==================+=========================================================================+
+| `BN.CAB.XOKA.CD` | Current account balance (current US$, BoP) |                            |
+|                  | | `BN.CAB.XOKA.GD.ZS` | Current account balance (% of GDP) |            |
+|                  | | `BN.GSR.GNFS.CD` | Net trade in goods and services (current US$, BoP) |
++------------------+-------------------------------------------------------------------------+
+| `BN.GSR.MRCH.CD` | Net trade in goods (current US$, BoP) |                                 |
+|                  | | `BN.GSR.FCTY.CD` | Net primary income (current US$, BoP)              |
++------------------+-------------------------------------------------------------------------+
+
+### Current Account: Transfers
+
++------------------------+----------------------------------------------------------------------+
+| Series Code            | Indicator Name                                                       |
++========================+======================================================================+
+| `BM.TRF.PRVT.CD`       | Secondary income, other sectors, payments (BoP, current US$) |       |
+|                        | | `BM.TRF.PWKR.CD.DT` | Personal remittances, paid (current US$)     |
++------------------------+----------------------------------------------------------------------+
+| `BN.TRF.CURR.CD`       | Net secondary income (current US$, BoP) |                            |
+|                        | | `BX.TRF.CURR.CD` | Secondary income receipts (BoP, current US$)    |
++------------------------+----------------------------------------------------------------------+
+| `BX.TRF.PWKR.CD`       | Personal transfers, receipts (current US$, BoP) |                    |
+|                        | | `BX.TRF.PWKR.CD.DT` | Personal remittances, received (current US$) |
++------------------------+----------------------------------------------------------------------+
+| `BX.TRF.PWKR.DT.GD.ZS` | Personal remittances, received (% of GDP)                            |
++------------------------+----------------------------------------------------------------------+
+
+### Capital & Financial Account
+
++------------------------+-----------------------------------------------------------------------------------+
+| Series Code            | Indicator Name                                                                    |
++========================+===================================================================================+
+| `BM.KLT.DINV.CD.WD`    | Foreign direct investment, net outflows (BoP, current US$) |                      |
+|                        | | `BM.KLT.DINV.WD.GD.ZS` | Foreign direct investment, net outflows (% of GDP) |   |
+|                        | | `BN.FIN.TOTL.CD` | Net financial account (BoP, current US$)                     |
++------------------------+-----------------------------------------------------------------------------------+
+| `BN.KAC.EOMS.CD`       | Net errors and omissions (current US$, BoP) |                                     |
+|                        | | `BN.KLT.DINV.CD` | Foreign direct investment, net (current US$, BoP)            |
++------------------------+-----------------------------------------------------------------------------------+
+| `BN.KLT.PTXL.CD`       | Portfolio investment, net (current US$, BoP) |                                    |
+|                        | | `BN.RES.INCL.CD` | Reserves and related items (current US$, BoP)                |
++------------------------+-----------------------------------------------------------------------------------+
+| `BN.TRF.KOGT.CD`       | Net capital account (BoP, current US$) |                                          |
+|                        | | `BX.KLT.DINV.CD.WD` | Foreign direct investment, net inflows (BoP, current US$) |
++------------------------+-----------------------------------------------------------------------------------+
+| `BX.KLT.DINV.WD.GD.ZS` | Foreign direct investment, net inflows (% of GDP)                                 |
++------------------------+-----------------------------------------------------------------------------------+
+| `BX.PEF.TOTL.CD.WD`    | Portfolio equity, net inflows (BoP, current US\$)                                 |
++------------------------+-----------------------------------------------------------------------------------+
+
+### Reserves & Other Items
+
++---------------------+-------------------------------------------------------------------------+
+| Series Code         | Indicator Name                                                          |
++=====================+=========================================================================+
+| `BX.GRT.EXTA.CD.WD` | Grants, excluding technical cooperation (BoP, current US$) |            |
+|                     | | `BX.GRT.TECH.CD.WD` | Technical cooperation grants (BoP, current US$) |
++---------------------+-------------------------------------------------------------------------+
+
+## Infrastructure: Communications
+
+| Series Code      | Indicator Name                                  |
+|------------------|-------------------------------------------------|
+| `BX.GSR.CCIS.CD` | ICT service exports (BoP, current US\$)         |
+| `BX.GSR.CCIS.ZS` | ICT service exports (% of service exports, BoP) |
+
+## Public Sector: Policy & Institutions
+
++--------------------+--------------------------------------------------------------------------------+
+| Series Code        | Indicator Name                                                                 |
++====================+================================================================================+
+| `CC.EST`           | Control of Corruption: Estimate                                                |
++--------------------+--------------------------------------------------------------------------------+
+| `CC.NO.SRC`        | Control of Corruption: Number of Sources                                       |
++--------------------+--------------------------------------------------------------------------------+
+| `CC.PER.RNK`       | Control of Corruption: Percentile Rank                                         |
++--------------------+--------------------------------------------------------------------------------+
+| `CC.PER.RNK.LOWER` | Control of Corruption: Percentile Rank, Lower Bound of 90% Confidence Interval |
++--------------------+--------------------------------------------------------------------------------+
+| `CC.PER.RNK.UPPER` | Control of Corruption: Percentile Rank, Upper Bound of 90% Confidence Interval |
++--------------------+--------------------------------------------------------------------------------+
+
+## Energy & Mining
+
+### Energy: Access
+
++---------------------+------------------------------------------------------+
+| Series Code         | Indicator Name                                       |
++=====================+======================================================+
+| `EG.ELC.ACCS.ZS`    | Access to electricity (% of population)              |
++---------------------+------------------------------------------------------+
+| `EG.ELC.ACCS.RU.ZS` | Access to electricity, rural (% of rural population) |
++---------------------+------------------------------------------------------+
+| `EG.ELC.ACCS.UR.ZS` | Access to electricity, urban (% of urban population) |
++---------------------+------------------------------------------------------+
+
+### Energy: Production & Sources
+
++------------------+-------------------------------------------------------------------------------------+
+| Series Code      | Indicator Name                                                                      |
++==================+=====================================================================================+
+| `EG.ELC.FOSL.ZS` | Electricity production from oil, gas and coal sources (% of total)                  |
++------------------+-------------------------------------------------------------------------------------+
+| `EG.ELC.HYRO.ZS` | Electricity production from hydroelectric sources (% of total)                      |
++------------------+-------------------------------------------------------------------------------------+
+| `EG.ELC.NUCL.ZS` | Electricity production from nuclear sources (% of total)                            |
++------------------+-------------------------------------------------------------------------------------+
+| `EG.ELC.RNWX.ZS` | Electricity production from renewable sources, excluding hydroelectric (% of total) |
++------------------+-------------------------------------------------------------------------------------+
+| `EG.ELC.RNWX.KH` | Electricity production from renewable sources, excluding hydroelectric (kWh)        |
++------------------+-------------------------------------------------------------------------------------+
+| `EG.ELC.RNWX.ZS` | Renewable electricity output (% of total electricity output)                        |
++------------------+-------------------------------------------------------------------------------------+
+
+### Energy: Use & Consumption
+
++---------------------+--------------------------------------------------------------------+
+| Series Code         | Indicator Name                                                     |
++=====================+====================================================================+
+| `EG.USE.COMM.FO.ZS` | Fossil fuel energy consumption (% of total)                        |
++---------------------+--------------------------------------------------------------------+
+| `EG.USE.CRNW.ZS`    | Renewable energy consumption (% of total final energy consumption) |
++---------------------+--------------------------------------------------------------------+
+| `EG.USE.ELEC.KH.PC` | Electric power consumption (kWh per capita)                        |
++---------------------+--------------------------------------------------------------------+
+| `EG.USE.PCAP.KG.OE` | Energy use (kg of oil equivalent per capita)                       |
++---------------------+--------------------------------------------------------------------+
+
+### Energy: Imports & Dependence
+
++---------------------+-------------------------------------------------------------------+
+| Series Code         | Indicator Name                                                    |
++=====================+===================================================================+
+| `EG.IMP.CONS.ZS`    | Energy imports, net (% of energy use)                             |
++---------------------+-------------------------------------------------------------------+
+| `EG.ELC.LOSS.ZS`    | Electric power transmission and distribution losses (% of output) |
++---------------------+-------------------------------------------------------------------+
+
+## Financial Sector
+
+### Financial System: Depth
+
++------------------+---------------------------------------------------------------------------------------------------------------+
+| Series Code      | Indicator Name                                                                                                |
++==================+===============================================================================================================+
+| `EG.DFT.ACCS.ZS` | Adults with an account at a financial institution or mobile-money-service provider (% of population ages 15+) |
++------------------+---------------------------------------------------------------------------------------------------------------+
+| `EG.DFT.FICT.ZS` | Firms using banks to finance working capital (% of firms)                                                     |
++------------------+---------------------------------------------------------------------------------------------------------------+
+
+## **Financial Sector: Development**
+
+### Debt: External
+
++---------------------+-----------------------------------------------------------------------------------------------------+
+| Series Code         | Indicator Name                                                                                      |
++=====================+=====================================================================================================+
+| `DT.DOD.DECT.CD`    | External debt stocks, total (DOD, current US$) |                                                    |
+|                     | | `DT.DOD.DECT.GN.ZS` | External debt stocks (% of GNI) |                                           |
+|                     | | `DT.DOD.DECT.EX.ZS` | External debt stocks (% of exports of goods, services and primary income) | |
+|                     | | `DT.DOD.DLXF.CD` | External debt stocks, long-term (DOD, current US$)                             |
++---------------------+-----------------------------------------------------------------------------------------------------+
+| `DT.DOD.DSTC.CD`    | External debt stocks, short-term (DOD, current US$) |                                               |
+|                     | | `DT.DOD.DPPG.CD` | External debt stocks, private nonguaranteed (PNG) (DOD, current US$)           |
++---------------------+-----------------------------------------------------------------------------------------------------+
+| `DT.DOD.DPPG.GN.ZS` | External debt stocks, private nonguaranteed (% of GNI)                                              |
++---------------------+-----------------------------------------------------------------------------------------------------+
+
+### Debt: Service
+
++---------------------+----------------------------------------------------------------------------------+
+| Series Code         | Indicator Name                                                                   |
++=====================+==================================================================================+
+| `DT.TDS.DECT.EX.ZS` | Total debt service (% of exports of goods, services and primary income)          |
++---------------------+----------------------------------------------------------------------------------+
+| `DT.TDS.DECT.GN.ZS` | Total debt service (% of GNI)                                                    |
++---------------------+----------------------------------------------------------------------------------+
+| `DT.TDS.DPPG.CD`    | Debt service on external debt, private nonguaranteed (PNG) (TDS, current US$) |  |
+|                     | | `DT.TDS.DLXF.CD` | Debt service on external debt, long-term (TDS, current US$) |
++---------------------+----------------------------------------------------------------------------------+
+
+### Debt: IMF
+
++-------------------+-------------------------------------------------------------------------------+
+| Series Code       | Indicator Name                                                                |
++===================+===============================================================================+
+| `DT.DIS.MIBR.CD`  | Drawings on IMF credit (DIS, current US$) |                                   |
+|                   | | `DT.DIS.OFFT.CD` | Disbursements from official creditors (DIS, current US$) |
++-------------------+-------------------------------------------------------------------------------+
+| `DT.DIS.PRVT.CD`  | Disbursements from private creditors (DIS, current US\$)                      |
++-------------------+-------------------------------------------------------------------------------+
+
+## **Financial Sector: Markets**
+
+### Financial Market: Development
+
++----------------------+-----------------------------------------------------------------+
+| Series Code          | Indicator Name                                                  |
++======================+=================================================================+
+| `FD.AST.PRVT.GD.ZS`  | Domestic credit to private sector (% of GDP)                    |
++----------------------+-----------------------------------------------------------------+
+| `FD.AST.CGOV.GD.ZS`  | Domestic credit to government and public enterprises (% of GDP) |
++----------------------+-----------------------------------------------------------------+
+| `FD.RES.LIQU.AS.ZS`  | Bank liquid reserves to bank assets ratio (%)                   |
++----------------------+-----------------------------------------------------------------+
+
+### Financial Market: Efficiency
+
+| Series Code      | Indicator Name                              |
+|------------------|---------------------------------------------|
+| `FB.ATM.TOTL.P5` | ATMs per 100,000 adults                     |
+| `FB.CBK.BRCH.P5` | Commercial bank branches per 100,000 adults |
+
+### Financial Market: Stability
+
++------------------------+---------------------------------------------------------+
+| Series Code            | Indicator Name                                          |
++========================+=========================================================+
+| `FD.RES.LIQU.AS.ZS`    | Liquid liabilities to GDP (%)                           |
++------------------------+---------------------------------------------------------+
+| `FS.AST.DOMS.GD.ZS`    | Domestic credit provided by financial sector (% of GDP) |
++------------------------+---------------------------------------------------------+
+
+## **Financial Sector: Institutions**
+
+### Financial Institutions: Access
+
++-----------------------+--------------------------------------------------------------+
+| Series Code           | Indicator Name                                               |
++=======================+==============================================================+
+| `FI.RES.TOTL.CD`      | Total reserves (includes gold, current US$) |                |
+|                       | | `FI.RES.XGLD.CD` | Total reserves minus gold (current US$) |
++-----------------------+--------------------------------------------------------------+
+
+### Financial Institutions: Depth
+
+| Series Code         | Indicator Name                       |
+|---------------------|--------------------------------------|
+| `FS.AST.DOMS.GD.ZS` | Financial system deposits to GDP (%) |
+| `FB.BNK.CAPA.ZS`    | Bank capital to assets ratio (%)     |
+
+## **Financial Flows**
+
+### Financial Flows: Foreign Direct Investment
+
++---------------------+----------------------------------------------------+
+| Series Code         | Indicator Name                                     |
++=====================+====================================================+
+| `FI.FDI.TOTL.CD`    | Foreign direct investment, net (BoP, current US\$) |
++---------------------+----------------------------------------------------+
+| `FI.FDI.TOTL.GD.ZS` | Foreign direct investment, net (% of GDP)          |
++---------------------+----------------------------------------------------+
+
+### Financial Flows: Portfolio
+
++---------------------+--------------------------------------------------------------------+
+| Series Code         | Indicator Name                                                     |
++=====================+====================================================================+
+| `FI.PORT.EQTL.CD`   | Portfolio equity, net inflows (BoP, current US$) |                 |
+|                     | | `FI.PORT.DEBT.CD` | Portfolio debt flows, net (BoP, current US$) |
++---------------------+--------------------------------------------------------------------+
+
+### Financial Flows: Remittances
+
+| Series Code         | Indicator Name                            |
+|---------------------|-------------------------------------------|
+| `FI.RMT.COST.IB.ZS` | Remittance costs of sending \$200 (%)     |
+| `FI.RMT.XPWD.MP.ZS` | Personal remittances, received (% of GDP) |
+
+## **Fiscal Sector**
+
+### Fiscal: Revenue
+
+| Series Code   | Indicator Name            |
+|---------------|---------------------------|
+| `FR.INR.RINR` | Real interest rate (%)    |
+| `FR.INR.LEND` | Lending interest rate (%) |
+| `FR.INR.DPST` | Deposit interest rate (%) |
+
+### Fiscal: Expenditure
+
+| Series Code         | Indicator Name                           |
+|---------------------|------------------------------------------|
+| `FE.EXP.DEFN.GD.ZS` | Expense (% of GDP)                       |
+| `FE.EXP.CMFT.ZS`    | Compensation of employees (% of expense) |
+
+### Fiscal: Balance
+
+| Series Code        | Indicator Name                                 |
+|--------------------|------------------------------------------------|
+| `FB.BNK.CAPA.ZS`   | Cash surplus/deficit (% of GDP)                |
+| `FB.BNK.QTA.PS.ZS` | Net lending (+) / net borrowing (-) (% of GDP) |
+
+## **Fragility & Conflict**
+
++-----------------------+-----------------------------------------------------------+
+| Series Code           | Indicator Name                                            |
++=======================+===========================================================+
+| `FR.INR.RISK`         | Country Policy and Institutional Assessment (CPIA) rating |
++-----------------------+-----------------------------------------------------------+
+| `FR.INR.FRGN`         | CPIA fiscal policy rating                                 |
++-----------------------+-----------------------------------------------------------+
+| `FR.INR.DEBT`         | CPIA debt policy rating                                   |
++-----------------------+-----------------------------------------------------------+
+
+### Gender: Education
+
++---------------------+-----------------------------------------------------------------------------+
+| Series Code         | Indicator Name                                                              |
++=====================+=============================================================================+
+| `SE.ENR.PRSC.FM.ZS` | School enrollment, primary and secondary (gross), gender parity index (GPI) |
++---------------------+-----------------------------------------------------------------------------+
+| `SE.ENR.TERT.FM.ZS` | School enrollment, tertiary (gross), gender parity index (GPI)              |
++---------------------+-----------------------------------------------------------------------------+
+| `SE.PRM.ENRL.FM.ZS` | Ratio of female to male primary enrollment (%)                              |
++---------------------+-----------------------------------------------------------------------------+
+
+### Gender: Employment
+
++------------------------+--------------------------------------------------------------------------+
+| Series Code            | Indicator Name                                                           |
++========================+==========================================================================+
+| `SL.EMP.TOTL.SP.FE.ZS` | Employment to population ratio, 15+, female (%)                          |
++------------------------+--------------------------------------------------------------------------+
+| `SL.TLF.TOTL.FE.ZS`    | Labor force participation rate, female (% of female population ages 15+) |
++------------------------+--------------------------------------------------------------------------+
+| `SL.UEM.TOTL.FE.ZS`    | Unemployment, female (% of female labor force)                           |
++------------------------+--------------------------------------------------------------------------+
+
+### Gender: Entrepreneurship
+
++-----------------------+-----------------------------------------------------------+
+| Series Code           | Indicator Name                                            |
++=======================+===========================================================+
+| `IC.FRM.FEMO.ZS`      | Firms with female participation in ownership (% of firms) |
++-----------------------+-----------------------------------------------------------+
+| `IC.FRM.FEMO.TO.ZS`   | Firms with female top manager (% of firms)                |
++-----------------------+-----------------------------------------------------------+
+
+### Gender: Politics
+
++----------------------+---------------------------------------------------------------+
+| Series Code          | Indicator Name                                                |
++======================+===============================================================+
+| `SG.GEN.PARL.ZS`     | Proportion of seats held by women in national parliaments (%) |
++----------------------+---------------------------------------------------------------+
+| `SG.GEN.LOCL.ZS`     | Proportion of seats held by women in local governments (%)    |
++----------------------+---------------------------------------------------------------+
+
+## 🏥 **Health**
+
+### Health: Systems
+
++-------------------------+------------------------------------------------------+
+| Series Code             | Indicator Name                                       |
++=========================+======================================================+
+| `SH.XPD.CHEX.GD.ZS`     | Current health expenditure (% of GDP)                |
++-------------------------+------------------------------------------------------+
+| `SH.XPD.CHEX.PC.CD`     | Current health expenditure per capita (current US\$) |
++-------------------------+------------------------------------------------------+
+| `SH.MED.BEDS.ZS`        | Hospital beds (per 1,000 people)                     |
++-------------------------+------------------------------------------------------+
+| `SH.MED.PHYS.ZS`        | Physicians (per 1,000 people)                        |
++-------------------------+------------------------------------------------------+
+| `SH.MED.NUMW.P3`        | Nursing and midwifery personnel (per 1,000 people)   |
++-------------------------+------------------------------------------------------+
+
+### Health: Outcomes
+
+| Series Code         | Indicator Name                                 |
+|---------------------|------------------------------------------------|
+| `SP.DYN.LE00.IN`    | Life expectancy at birth, total (years)        |
+| `SP.DYN.LE00.FE.IN` | Life expectancy at birth, female (years)       |
+| `SP.DYN.LE00.MA.IN` | Life expectancy at birth, male (years)         |
+| `SP.DYN.IMRT.IN`    | Mortality rate, infant (per 1,000 live births) |
+| `SP.DYN.CBRT.IN`    | Birth rate, crude (per 1,000 people)           |
+| `SP.DYN.CDRT.IN`    | Death rate, crude (per 1,000 people)           |
+
+### Health: Diseases
+
++---------------------+----------------------------------------------------------------------+
+| Series Code         | Indicator Name                                                       |
++=====================+======================================================================+
+| `SH.TBS.INCD`       | Incidence of tuberculosis (per 100,000 people)                       |
++---------------------+----------------------------------------------------------------------+
+| `SH.HIV.INCD.TL`    | Incidence of HIV (per 1,000 uninfected population)                   |
++---------------------+----------------------------------------------------------------------+
+| `SH.STA.MMRT`       | Maternal mortality ratio (modeled estimate, per 100,000 live births) |
++---------------------+----------------------------------------------------------------------+
+| `SH.STA.OWGH.ZS`    | Prevalence of overweight (% of adults)                               |
++---------------------+----------------------------------------------------------------------+
+
+### Health: Nutrition
+
++-----------------------+-------------------------------------------------------------+
+| Series Code           | Indicator Name                                              |
++=======================+=============================================================+
+| `SH.STA.MALN.ZS`      | Prevalence of malnutrition (% of children under 5)          |
++-----------------------+-------------------------------------------------------------+
+| `SH.STA.STNT.ZS`      | Prevalence of stunting (% of children under 5)              |
++-----------------------+-------------------------------------------------------------+
+| `SH.STA.ANVC.ZS`      | Prevalence of anemia among children (% of children under 5) |
++-----------------------+-------------------------------------------------------------+
+
+## 💻 **ICT (Information & Communication Technology)**
+
+### ICT: Access
+
+| Series Code      | Indicator Name                                   |
+|------------------|--------------------------------------------------|
+| `IT.NET.USER.ZS` | Individuals using the Internet (% of population) |
+| `IT.CEL.SETS.P2` | Mobile cellular subscriptions (per 100 people)   |
+| `IT.CEL.SETS`    | Mobile cellular subscriptions                    |
+| `IT.NET.BBND.P2` | Fixed broadband subscriptions (per 100 people)   |
+
+### ICT: Use
+
+| Series Code      | Indicator Name                                 |
+|------------------|------------------------------------------------|
+| `IT.NET.SECR.P6` | Secure Internet servers (per 1 million people) |
+| `IT.NET.SECR`    | Secure Internet servers                        |
+| `IT.NET.USER`    | Internet users                                 |
+
+### ICT: Trade
+
+| Series Code      | Indicator Name                                  |
+|------------------|-------------------------------------------------|
+| `BX.GSR.CCIS.CD` | ICT service exports (BoP, current US\$)         |
+| `BX.GSR.CCIS.ZS` | ICT service exports (% of service exports, BoP) |
+
+## **Industry**
+
+### Industry: Value Added
+
++-----------------------+-----------------------------------------------------------+
+| Series Code           | Indicator Name                                            |
++=======================+===========================================================+
+| `NV.IND.TOTL.ZS`      | Industry (including construction), value added (% of GDP) |
++-----------------------+-----------------------------------------------------------+
+| `NV.IND.MANF.ZS`      | Manufacturing, value added (% of GDP)                     |
++-----------------------+-----------------------------------------------------------+
+| `NV.IND.MANF.CD`      | Manufacturing, value added (current US\$)                 |
++-----------------------+-----------------------------------------------------------+
+
+### Industry: Employment
+
++------------------------+---------------------------------------------------------+
+| Series Code            | Indicator Name                                          |
++========================+=========================================================+
+| `SL.IND.EMPL.ZS`       | Employment in industry (% of total employment)          |
++------------------------+---------------------------------------------------------+
+| `SL.IND.EMPL.FE.ZS`    | Employment in industry, female (% of female employment) |
++------------------------+---------------------------------------------------------+
+
+### Industry: Production
+
+| Series Code      | Indicator Name                            |
+|------------------|-------------------------------------------|
+| `IP.JRN.ARTC.SC` | Scientific and technical journal articles |
+| `IP.PAT.RESD`    | Patent applications, residents            |
+| `IP.PAT.NRES`    | Patent applications, nonresidents         |
+
+## **International Development**
+
+### IDA: Resources
+
++-------------------+-------------------------------------------------------------------------------+
+| Series Code       | Indicator Name                                                                |
++===================+===============================================================================+
+| `DT.ODA.ALLD.CD`  | Net official development assistance and official aid received (current US$) | |
+|                   | | `DT.ODA.ODAT.GI.ZS` | Official development assistance grants (% of GNI) |   |
+|                   | | `DT.ODA.ODAT.CD` | Official development assistance (current US$)            |
++-------------------+-------------------------------------------------------------------------------+
+
+### IDA: Terms
+
++-----------------------------------+--------------------------------------------------------------+
+| Series Code                       | Indicator Name                                               |
++===================================+==============================================================+
+| `DT.GPA.MLAT.CD` `DT.TDS.MLAT.CD` | Grants, excluding technical cooperation (BoP, current US$) | |
+|                                   | Technical cooperation grants (BoP, current US$) \|           |
++-----------------------------------+--------------------------------------------------------------+
+
+## **Justice**
+
+### Justice: Institutions
+
++-------------------+-----------------------------------------------------------------------------+
+| Series Code       | Indicator Name                                                              |
++===================+=============================================================================+
+| `JI.POL.ICGL.ZS`  | CPIA building human resources rating (1=low to 6=high)                      |
++-------------------+-----------------------------------------------------------------------------+
+| `JI.POL.ICTR.ZS`  | CPIA policies for social inclusion/equity cluster average (1=low to 6=high) |
++-------------------+-----------------------------------------------------------------------------+
+
+# WDISeries-time
+
+### Health and Medical Indicators
+
+`SH.MED.NUMW.P3` - Nurses per 1,000 people
+
+`SH.MED.CMHW.P3` - Community health workers per 1,000 people
+
+`SH.MED.PHYS.ZS` - Physicians per 1,000 people
+
+`SH.FPL.SATM.ZS` - Satisfied with family planning services
+
+`SH.MLR.NETS.ZS` - Malaria prevention with insecticide-treated nets `SH.MLR.TRET.ZS` - Malaria treatment
+
+`SH.CON.1524.MA.ZS` - Condom use among males 15-24
+
+`SH.CON.1524.FE.ZS` - Condom use among females 15-24
+
+`SH.STA.ANVC.ZS` - Pregnant women receiving antenatal care
+
+`SH.STA.ARIC.ZS` - Acute respiratory infection care
+
+`SH.STA.BFED.ZS` - Exclusive breastfeeding
+
+`SH.STA.ORCF.ZS` - Oral rehydration therapy for diarrhea
+
+`SH.STA.BRTC.ZS` - Births attended by skilled health staff
+
+### Population and Demographic Indicators
+
+`SP.UWT.TFRT` - Unwanted fertility rate
+
+`SP.REG.DTHS.ZS` - Deaths registered
+
+`SP.REG.BRTH.ZS` - Births registered
+
+`SP.DYN.WFRT` - Women's fertility rate
+
+`SP.DYN.CONU.ZS` - Contraceptive prevalence, any method
+
+`SP.DYN.CONM.ZS` - Contraceptive prevalence, modern methods
+
+### Nutrition and Food Security
+
+`SN.ITK.SALT.ZS` - Salt iodization
+
+### Business and Economic Indicators
+
+`IC.FRM.DURS` - Time required to start business (days)
+
+`IC.CUS.DURS.EX` - Time to clear exports through customs
+
+`IC.FRM.CORR.ZS` - Firms experiencing corruption
+
+`IC.FRM.FEMO.ZS` - Firms with female participation in ownership
+
+`IC.TAX.METG` - Tax payments methodology
+
+`IC.FRM.BNKS.ZS` - Firms using banks for financing
+
+`IC.FRM.FREG.ZS` - Female registered businesses
+
+`IC.GOV.DURS.ZS` - Time spent with government regulations
+
+`IC.FRM.TRNG.ZS` - Firms offering formal training
+
+`IC.FRM.OUTG.ZS` - Firms with foreign ownership
+
+### Environmental Protection
+
+`ER.PTD.TOTL.ZS` - Terrestrial protected areas
+
+`ER.MRN.PTMR.ZS` - Marine protected areas
+
+`ER.LND.PTLD.ZS` - Land protected areas
+
+### Debt and Financial Indicators
+
+`DT.DOD.PVLX.GN.ZS` - Present value of debt to GNI ratio
+
+`DT.DOD.PVLX.EX.ZS` - Present value of debt to exports ratio
+
+`DT.DOD.PVLX.CD` - Present value of debt (current USD) \# WDISeries_ambiente
+
+Variáveis do csv :
+
+1.  **Series.Code**\
+    Código único do indicador (ex: `AG.CON.FERT.PT.ZS`).
+
+2.  **Topic**\
+    Tema geral do indicador (ex: *Environment: Agricultural production*).
+
+3.  [**Indicator.Name**](https://indicator.name/)\
+    Nome completo do indicador (ex: *Fertilizer consumption (% of fertilizer production)*).
+
+4.  **Short.definition**\
+    Vazio no exemplo, mas deve conter uma definição resumida.
+
+5.  **Long.definition**\
+    Descrição detalhada do que o indicador mede.
+
+6.  **Unit.of.measure**\
+    Unidade de medida (ex: `%`, `kg per hectare`, `square kilometers`).
+
+7.  **Periodicity**\
+    Frequência de coleta (ex: `Annual`).
+
+8.  **Base.Period**\
+    Período de referência para índices (ex: `2014-2016`).
+
+9.  **Other.notes**\
+    Notas adicionais sobre a série.
+
+10. **Aggregation.method**\
+    Método de agregação (ex: `Weighted average`, `Sum`).
+
+11. **Limitations.and.exceptions**\
+    Limitações e ressalvas sobre o uso dos dados.
+
+12. **Notes.from.original.source**\
+    Observações da fonte original.
+
+13. **General.comments**\
+    Comentários gerais.
+
+14. **Source**\
+    Fonte dos dados (ex: *FAO*, *IEA*, *UNEP*).
+
+15. **Statistical.concept.and.methodology**\
+    Descrição detalhada da metodologia estatística.
+
+16. **Development.relevance**\
+    Explicação sobre a importância do indicador para o desenvolvimento.
+
+17. **Related.source.links**\
+    Links para fontes relacionadas.
+
+18. **Other.web.links**\
+    Outros links relevantes.
+
+19. **Related.indicators**\
+    Indicadores relacionados.
+
+20. **License.Type**\
+    Tipo de licença (ex: `CC BY-4.0`)
+
+# Canadá
+
+Os dados do canadá sobre energia eu peguei dados de 1995 até 2023 o site que eu usei foi
+
+Os dados do Canáda está sendo coletado por quartos do ano
+
+<https://www150.statcan.gc.ca/n1/en/type/data?MM=1>
+
+O csv é dado pelo total dos principais combustiveis as medidas são todas dadas em kilowatts \### Class of electricity producer `tcp` -Total all classes of electricity producer
+
+`epu` -Electricity producer, electric utilities
+
+`epi`-Electricity producer, industries
+
+### Type of electricity generation
+
+`tct` -Total conventional thermal
+
+`cst` -Conventional steam turbine
+
+`ct`-Combustion turbine
+
+`ict`-Internal combustion turbine
+
+# EUA
+
+Sobre energia eu coletei os dados no site
+
+## Base de dados sobre emissão de gases e desmatamento
+
+LUCF (ou LULUCF) é a sigla em inglês para "Land Use, Land-Use Change and Forestry" (Uso da Terra, Mudança do Uso da Terra e Florestas), referindo-se a um setor de inventário de gases de efeito estufa
+
+. Este setor engloba as emissões e remoções de gases como o
+
+𝐶𝑂2
+
+resultantes de atividades humanas ligadas ao uso da terra, como desmatamento, expansão agrícola, agricultura, pecuária e silvicultura. No Brasil, o desmatamento é a principal causa das emissões deste setor, que busca contabilizar o carbono absorvido e liberado para combater as mudanças climáticas
+
+<https://www.climatewatchdata.org/data-explorer/historical-emissions?historical-emissions-data-sources=climate-watch&historical-emissions-gases=co2%2Cn2o&historical-emissions-regions=LAC%2CNAR&historical-emissions-sectors=%2Ctotal-including-lucf&page=1>

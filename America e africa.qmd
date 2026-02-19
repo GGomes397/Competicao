@@ -1,0 +1,193 @@
+---
+title: "Documentação América e Africa"
+format: html
+editor: visual
+---
+
+## Limpeza pelo continente americano e Africano
+
+Nesse chunck de cpodigo eu usei a biblioteca wdi e dplyr oara primeiro separar os países que compem o continente africa e continente americano o objetivo era criar as variáveis co os codigos desses países eque nos ajudariam para fazer a criação do csv de cada continente
+
+```{r}
+library(tidyverse)
+library(janitor)
+library(dplyr)
+library(WDI)
+
+paises <- as_tibble(WDI_data$country)
+africa <- paises |>
+  filter(
+    
+    region == "Sub-Saharan Africa" | 
+      (region == "Middle East & North Africa" & 
+         iso2c %in% c("DZ", "EG", "LY", "MA", "TN", "SD")) |
+      iso2c %in% c("MR", "KM", "SC", "MU", "DJ", "ER", "SO", "SH")
+  ) |>
+  filter(country != "") |>
+  arrange(country)
+unique(africa$country)
+cod_af <- africa$iso3c
+cod_af
+
+iso3c_paises_soberanos_americas <- c(
+ 
+  "CAN", "USA", "MEX",
+ 
+  "ATG", "BHS", "BRB", "BLZ", "CRI", "CUB", "DMA", "DOM", "SLV", 
+  "GRD", "GTM", "HTI", "HND", "JAM", "NIC", "PAN", "KNA", "LCA", 
+  "VCT", "TTO", 
+  
+
+  "ARG", "BOL", "BRA", "CHL", "COL", "ECU", "GUY", "PRY", "PER", 
+  "SUR", "URY", "VEN"
+)
+
+america <- paises %>%
+  filter(iso3c %in% iso3c_paises_soberanos_americas) %>%
+  select(country, iso3c, region)
+cod_am <- america$iso3c
+```
+
+Nos países americano vamos trabalhar com 31 países que são
+
+```         
+[1] "Argentina"           "Antigua and Barbuda" "Belize"              
+[4] "Brazil"              "Barbados"            "Canada"              
+[7] "Chile"               "Colombia"            "Costa Rica"         
+[10] "Cuba"                "Dominica"            "Dominican Republic" 
+[13] "Ecuador"             "Grenada"             "Guatemala"          
+[16] "Guyana"              "Honduras"            "Haiti"              
+[19] "Jamaica"             "Mexico"              "Nicaragua"          
+[22] "Panama"              "Peru"                "Paraguay"           
+[25] "El Salvador"         "Suriname"            "Trinidad and Tobago"
+[28] "Uruguay"             "United States"
+```
+
+Agora vamos fazer um csv de cada um dos csv's original só que dividindo pelos países dos continentes americano e africano
+
+```{r}
+WDIco_am <- WDIco |>
+  filter(Short.Name %in% paises_america |Country.Code %in% cod_am)
+write.csv(WDIco_am, "WDIcountry_America.csv", row.names = F)
+
+WDIco_af <- WDIco |>
+  filter(Short.Name %in% paises_africa | Country.Code %in% cod_af)
+write.csv(WDIco_af, "WDIcountry_Africa.csv", row.names = F)
+
+WDIcs_am <- WDIcs |>
+  filter(CountryCode %in% cod_am$iso3c)|>
+  filter(SeriesCode %in% indicadores)
+write.csv(WDIcs_am, "WDIcountryseries_America.csv", row.names = F)
+WDIcs_af <- WDIcs |>
+  filter(CountryCode %in% cod_af)|>
+  filter(SeriesCode %in% indicadores)
+
+write.csv(WDIcs_af, "WDIcountryseries_Africa.csv", row.names = F)
+
+cod_am_completo <- c(
+  # América do Norte
+  "USA", "CAN", "MEX",
+  # América Central
+  "GTM", "HND", "SLV", "NIC", "CRI", "PAN", "BLZ",
+  # Caribe
+  "CUB", "DOM", "HTI", "JAM", "TTO", "BHS", "BRB", "DMA", "GRD", "KNA", "LCA", "VCT",
+  # América do Sul
+  "BRA", "ARG", "COL", "PER", "VEN", "CHL", "ECU", "BOL", "PRY", "URY", "GUY", "SUR"
+)
+
+# Filtrar
+WDIft_am <- WDIft |>
+  filter(CountryCode %in% cod_am_completo) |>
+  mutate(Year = str_remove(Year, "YR"),
+         Year = as.numeric(Year)) |>
+  filter(Year >= 2001 & Year <= 2021)
+write.csv(WDIft_am, "WDIft_AM.csv", row.names = FALSE)
+
+WDIft_af <- WDIft |>
+  mutate(Year = str_remove(Year, "YR"),
+         Year = as.numeric(Year)) |>
+  filter(Year >= 2001 & Year <= 2021)
+
+
+write.csv(WDIft_af, "WDIft_Af.csv", row.names = FALSE)
+WDIst <- WDIst |>
+  mutate(Year = str_remove(Year, "YR"),
+         Year = as.numeric(Year)) |>
+  filter(Year >= 2001 & Year <= 2021)
+write.csv(WDIst, "WDIst_limpo.csv", row.names = FALSE)
+
+WDIs <- WDIs |>
+  filter(Series.Code %in% indicadores)
+write.csv(WDIs, "WDIs_indica.csv", row.names = FALSE)
+```
+
+# Organização do WDiCSV
+
+```{r}
+
+df_filtrado <- WDIcsv[WDIcsv$Indicator.Code %in% indicadores, ]
+df_filtrado$Indicator.Name <- NULL
+
+
+df_final <- df_filtrado %>%
+  select(Country.Name, Country.Code, Indicator.Code, X1960:X2024) %>%
+  pivot_longer(
+    cols = X1960:X2024,
+    names_to = "Year",
+    values_to = "Value"
+  ) %>%
+  mutate(Year = as.numeric(gsub("X", "", Year))) %>%
+  pivot_wider(
+    names_from = Indicator.Code,
+    values_from = Value
+  ) %>%
+  arrange(Year)
+```
+
+no WDICSV eu entendi que o csv está separado por regiões e nosso caso vamos ter que fazer as analizes pelas regiões aí pra isso feu peguei as divisões da regiões que me interessam
+
+```{r}
+# REGIÕES DA ÁFRICA
+cod_africa <- c(
+  "AFE",  # Africa Eastern and Southern
+  "AFW",  # Africa Western and Central
+  "SSF",  # Sub-Saharan Africa
+  "SSA",  # Sub-Saharan Africa (excluding high income)
+  "TSS"   # Sub-Saharan Africa (IDA & IBRD countries)
+)
+
+# REGIÕES DAS AMÉRICAS
+cod_americas <- c(
+  "LCN",  # Latin America & Caribbean
+  "LAC",  # Latin America & Caribbean (excluding high income)
+  "TLA",  # Latin America & the Caribbean (IDA & IBRD countries)
+  "NAC",  # North America
+  "CSS"   # Caribbean small states
+)
+
+# FILTRAR DADOS DA ÁFRICA (2001-2021)
+wdicsv_africa <- df_final %>%
+  filter(Year >= 2001 & Year <= 2021) %>%
+  filter(Country.Code %in% cod_africa)
+
+# FILTRAR DADOS DAS AMÉRICAS (2001-2021)
+wdicsv_americas <- df_final %>%
+  filter(Year >= 2001 & Year <= 2021) %>%
+  filter(Country.Code %in% cod_americas)
+
+# VERIFICAR RESULTADOS
+cat("=== DADOS DA ÁFRICA ===\n")
+cat("Dimensões:", dim(wdicsv_africa), "\n")
+cat("Regiões encontradas:", toString(unique(wdicsv_africa$Country.Name)), "\n")
+cat("Anos:", toString(unique(wdicsv_africa$Year)), "\n\n")
+
+cat("=== DADOS DAS AMÉRICAS ===\n")
+cat("Dimensões:", dim(wdicsv_americas), "\n")
+cat("Regiões encontradas:", toString(unique(wdicsv_americas$Country.Name)), "\n")
+cat("Anos:", toString(unique(wdicsv_americas$Year)), "\n")
+
+# SALVAR CSVs
+write.csv(wdicsv_africa, "wdicsv_africa_2001_2021.csv", row.names = FALSE)
+write.csv(wdicsv_americas, "wdicsv_americas_2001_2021.csv", row.names = FALSE)
+
+```

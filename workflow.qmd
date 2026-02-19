@@ -1,0 +1,35 @@
+---
+title: "workflow"
+format: html
+editor: visual
+---
+
+## 
+
+## **Metodologia Recomendada:**
+
+1.  **Dados em painel** - múltiplos países, múltiplos anos
+
+2.  **Análise de correlação** entre mix energético e indicadores econômicos
+
+3.  **Regressões multivariadas** controlando por:
+
+    -   Nível de desenvolvimento
+
+    -   Estrutura industrial
+
+    -   Políticas governamentais
+
+    -   Fatores geográficos
+
+## **Fontes de Dados Principais:**
+
+-   **World Bank WDI** - para maioria dos indicadores
+
+-   **IRENA** - para dados específicos de emprego em energias renováveis
+
+-   **OECD** - para dados de inovação e políticas
+
+-   **BP Statistical Review** - para dados detalhados de energia
+
+Quer que eu ajude a estruturar uma base de dados específica para testar essas hipóteses?

@@ -1,0 +1,249 @@
+---
+title: "Indicadores"
+format: html
+editor: visual
+---
+
+# Indicadores
+
+## Código para procurar pela biblioteca WDI
+
+```{r}
+library(WDI)
+
+# Buscar indicadores de energia
+indicadores_energia <- WDIsearch("energy")
+indicadores_eletricidade <- WDIsearch("electricity")
+print(WDIsearch(" IC.BUS.EASE.XQ"))
+# Baixar dados específicos
+dados_energia <- WDI(
+  country = "all", 
+  indicator = c("EG.USE.PCAP.KG.OE", "EG.ELC.ACCS.ZS"),
+  start = 2000, 
+  end = 2020
+)
+todos_indicadores <- WDIsearch("")  # Lista completa
+indicadores_EG <- todos_indicadores[grepl("^EG", todos_indicadores$indicator), ]
+print(indicadores_EG)
+```
+
+# Categorias
+
+-   EG.USE.\* - Uso de energia
+
+-   EG.ELC.\* - Eletricidade
+
+-   EG.IMP.\* - Importações de energia
+
+-   EG.EXP.\* - Exportações de energia
+
+-   EN.ATM.CO2E.\* - Emissões de CO2
+
+### Consumo e Produção de Energia
+
+`EG.USE.COMM.FO.ZS` - Fossil fuel energy consumption (% of total)\*
+
+`EG.USE.PCAP.KG.OE` - Energy use (kg of oil equivalent per capita)\*
+
+`EG.ELC.RNEW.ZS` - Renewable electricity output (% of total electricity output)
+
+`EG.ELC.FOSL.ZS` - Electricity production from oil, gas and coal sources (% of total)\*
+
+### Acesso à energia
+
+`EG.ELC.ACCS.ZS` - Access to electricity (% of population)
+
+`EG.ELC.ACCS.RU.ZS` - Access to electricity, rural (% of rural population)
+
+`EG.ELC.ACCS.UR.ZS` - Access to electricity, urban (% of urban population)
+
+### Energia renováveis
+
+`EG.FEC.RNEW.ZS` - Renewable energy consumption (% of total final energy consumption)\* `EG.ELC.RNWX.KH` - Electricity production from renewable sources, excluding hydroelectric (kWh) `EG.ELC.RNWX.ZS` - Electricity production from renewable sources, excluding hydroelectric (% of total)
+
+### Combustíveis e emissões
+
+`EN.ATM.CO2E.KT` - CO2 emissions (kt)\*
+
+`EN.ATM.CO2E.PC` - CO2 emissions (metric tons per capita)
+
+`EN.ATM.CO2E.SF.ZS` - CO2 emissions from solid fuel consumption (% of total)
+
+`EN.ATM.CO2E.LF.ZS` - CO2 emissions from liquid fuel consumption (% of total)
+
+`EN.ATM.CO2E.GF.ZS` - CO2 emissions from gaseous fuel consumption (% of total)
+
+## Resultados Econômicos e Macroeconomicos
+
+### Crescimento e Desenvolvimento
+
+`NY.GDP.MKTP.KD.ZG` - GDP growth (annual %)\*
+
+`NY.GDP.PCAP.KD` - GDP per capita\*
+
+`NV.IND.TOTL.KD` - Industry value added
+
+### Comércio e Balança Comercial
+
+`NE.EXP.GNFS.ZS` - Exports (% of GDP)
+
+`NE.IMP.GNFS.ZS` - Imports (% of GDP)
+
+`NE.RSB.GNFS.ZS` - Resource balance (% of GDP)
+
+## Emprego e Mercado de Trabalho
+
+`SL.UEM.TOTL.ZS` - Unemployment rate\*
+
+`SL.TLF.TOTL.IN` - Labor force participation\*
+
+### Preços e custo de vida
+
+`FP.CPI.TOTL.ZG` - Inflation, consumer prices\*
+
+`EP.PMP.DESL.CD` - Diesel prices
+
+`EP.PMP.SGAS.CD` - Gasoline prices
+
+### Inovação e competitividade
+
+`IP.PAT.RESD` - Patent applications (residents)
+
+`GB.XPD.RSDV.GD.ZS` - Research and development expenditure (% of GDP)
+
+`IC.BUS.EASE.XQ` - Ease of doing business index
+
+### Impactos Ambientais com Consequências Econômicas
+
+`EN.ATM.CO2E.PC` - CO2 emissions per capita\*
+
+`EN.ATM.PM25.MC.M3` - PM2.5 air pollution\*
+
+`ER.H2O.FWST.ZS` - Freshwater withdrawals (% of internal resources)
+
+# Hipóteses Específicas para Testar:
+
+### H1: Transição Energética vs Crescimento Econômico
+
+dá pra testar
+
+Variáveis independentes: EG.ELC.RNEW.ZS, EG.FEC.RNEW.ZS
+
+Variáveis dependentes: NY.GDP.MKTP.KD.ZG, NY.GDP.PCAP.KD
+
+### H2: Energias Renováveis vs Emprego \*
+
+Variáveis independentes: EG.ELC.RNEW.ZS\
+Variáveis dependentes: SL.UEM.TOTL.ZS, JI.TLF.TOTL\
+
+### H3: Dependência de Combustíveis Fósseis vs Estabilidade Econômica\*
+
+Variáveis independentes: EG.USE.COMM.FO.ZS
+
+Variáveis dependentes: FP.CPI.TOTL.ZG, GC.DOD.TOTL.GD.ZS
+
+### H4: Investimento em Energia Limpa vs Inovaçãos-
+
+Variáveis independentes: GB.XPD.RSDV.GD.ZS
+
+Variáveis dependentes: IP.PAT.RESD, IC.BUS.EASE.XQ
+
+## Formato dos valores dos indicadores
+
+### **Energia e Meio Ambiente:**
+
+-   `"EG.USE.COMM.FO.ZS"` - **%** - Uso de combustíveis fósseis (% do total de energia)
+
+-   `"EG.USE.PCAP.KG.OE"` - **kg** - Uso de energia per capita (kg de equivalente de petróleo)
+
+-   `"EG.ELC.RNEW.ZS"` - **%** - Eletricidade de fontes renováveis (% do total)
+
+-   `"EG.ELC.FOSL.ZS"` - **%** - Eletricidade de combustíveis fósseis (% do total)
+
+-   `"EG.FEC.RNEW.ZS"` - **%** - Energia renovável (% do consumo total de energia)
+
+-   `"EN.ATM.CO2E.KT"` - **kt** - Emissões de CO2 (quilotoneladas)
+
+-   `"EN.ATM.CO2E.PC"` - **toneladas métricas** - Emissões de CO2 per capita
+
+-   `"EN.ATM.PM25.MC.M3"` - **μg/m³** - Concentração de PM2.5 (microgramas por metro cúbico)
+
+### **Economia:**
+
+-   `"NY.GDP.MKTP.KD.ZG"` - **%** - Crescimento do PIB (% anual)
+
+-   `"NY.GDP.PCAP.KD"` - **US\$ constantes** - PIB per capita
+
+-   `"FP.CPI.TOTL.ZG"` - **%** - Inflação (% anual)
+
+-   `"SL.UEM.TOTL.ZS"` - **%** - Desemprego (% da força de trabalho total)
+
+-   `"GC.DOD.TOTL.GD.ZS"` - **%** - Dívida do governo (% do PIB)
+
+### **Outros:**
+
+-   `"JI.TLF.TOTL"` - **número absoluto** - Total da força de trabalho
+
+-   `"GB.XPD.RSDV.GD.ZS"` - **%** - Gastos com P&D (% do PIB)
+
+-   `"IP.PAT.RESD"` - **número absoluto** - Patentes residenciais
+
+-   `"IC.BUS.EASE.XQ"` - **índice** - Facilidade para fazer negócios (ranking/índice)
+
+## Descrição das regiões:
+
+## Regiões da Africa
+
+-   **`AFE`** - Africa Eastern and Southern (África Oriental e Austral)
+
+-   **`AFW`** - Africa Western and Central (África Ocidental e Central)
+
+-   **`SSF`** - Sub-Saharan Africa (África Subsaariana)
+
+-   **`SSA`** - Sub-Saharan Africa (excluding high income) (África Subsaariana exceto alta renda)
+
+-   **`TSS`** - Sub-Saharan Africa (IDA & IBRD countries) (África Subsaariana países IDA/IBRD)
+
+### **REGIÕES DA ÁSIA E PACÍFICO**
+
+-   **`EAS`** - East Asia & Pacific (Leste Asiático e Pacífico)
+
+-   **`EAP`** - East Asia & Pacific (excluding high income) (Leste Asiático e Pacífico exceto alta renda)
+
+-   **`TEA`** - East Asia & Pacific (IDA & IBRD countries) (Leste Asiático e Pacífico países IDA/IBRD)
+
+-   **`SAS`** - South Asia (Sul da Ásia)
+
+-   **`TSA`** - South Asia (IDA & IBRD) (Sul da Ásia países IDA/IBRD)
+
+-   **`MEA`** - Middle East, North Africa, Afghanistan & Pakistan (Oriente Médio, Norte da África, Afeganistão e Paquistão)
+
+-   **`MNA`** - Middle East, North Africa, Afghanistan & Pakistan (excluding high income)
+
+-   **`TMN`** - Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)
+
+### **🟢 REGIÕES DAS AMÉRICAS**
+
+-   **`LCN`** - Latin America & Caribbean (América Latina e Caribe)
+
+-   **`LAC`** - Latin America & Caribbean (excluding high income) (América Latina e Caribe exceto alta renda)
+
+-   **`TLA`** - Latin America & the Caribbean (IDA & IBRD countries) (América Latina e Caribe países IDA/IBRD)
+
+-   **`NAC`** - North America (América do Norte)
+
+-   **`CSS`** - Caribbean small states (Pequenos estados do Caribe)
+
+### **🔵 REGIÕES DA EUROPA**
+
+-   **`EMU`** - Euro area (Zona do Euro)
+
+-   **`EUU`** - European Union (União Europeia)
+
+-   **`ECS`** - Europe & Central Asia (Europa e Ásia Central)
+
+-   **`ECA`** - Europe & Central Asia (excluding high income) (Europa e Ásia Central exceto alta renda)
+
+-   **`TEC`** - Europe & Central Asia (IDA & IBRD countries) (Europa e Ásia Central países IDA/IBRD)
+
+-   **`CEB`** - Central Europe and the Baltics (Europa Central e Países Bálticos)

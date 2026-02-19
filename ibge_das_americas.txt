@@ -1,0 +1,36 @@
+Subregião,País,Sigla,Nome_Completo_do_Instituto
+América do Sul,Argentina,INDEC,Instituto Nacional de Estadística y Censos
+América do Sul,Bolívia,INE,Instituto Nacional de Estadística
+América do Sul,Brasil,IBGE,Instituto Brasileiro de Geografia e Estatística
+América do Sul,Chile,INE,Instituto Nacional de Estadísticas
+América do Sul,Colômbia,DANE,Departamento Administrativo Nacional de Estadística
+América do Sul,Equador,INEC,Instituto Nacional de Estadística y Censos
+América do Sul,Guiana,BoS,Bureau of Statistics
+América do Sul,Paraguai,INE,Instituto Nacional de Estadística
+América do Sul,Peru,INEI,Instituto Nacional de Estadística e Informática
+América do Sul,Suriname,ABS,Algemeen Bureau voor de Statistiek
+América do Sul,Uruguai,INE,Instituto Nacional de Estadística
+América do Sul,Venezuela,INE,Instituto Nacional de Estadística
+América Central Continental,Belize,SIB,Statistical Institute of Belize
+América Central Continental,Costa Rica,INEC,Instituto Nacional de Estadística y Censos
+América Central Continental,El Salvador,DIGESTYC,Dirección General de Estadística y Censos
+América Central Continental,Guatemala,INE,Instituto Nacional de Estadística
+América Central Continental,Honduras,INE,Instituto Nacional de Estadística
+América Central Continental,Nicarágua,INIDE,Instituto Nacional de Información de Desarrollo
+América Central Continental,Panamá,INEC,Instituto Nacional de Estadística y Censo
+América Central Insular,Antígua e Barbuda,ABS,Antigua and Barbuda Statistics Division
+América Central Insular,Bahamas,Dept. of Statistics,Department of Statistics
+América Central Insular,Barbados,BSS,Barbados Statistical Service
+América Central Insular,Cuba,ONEI,Oficina Nacional de Estadística e Información
+América Central Insular,Dominica,CSO,Central Statistical Office
+América Central Insular,Granada,CSO,Central Statistical Office
+América Central Insular,Haiti,IHSI,Institut Haïtien de Statistique et d'Informatique
+América Central Insular,Jamaica,STATIN,Statistical Institute of Jamaica
+América Central Insular,República Dominicana,ONE,Oficina Nacional de Estadística
+América Central Insular,Santa Lúcia,CSS,Central Statistical Office
+América Central Insular,São Cristóvão e Névis,DOS,Department of Statistics
+América Central Insular,São Vicente e Granadinas,CSS,Central Statistical Office
+América Central Insular,Trinidad e Tobago,CSO,Central Statistical Office
+América do Norte,Canadá,StatCan,Statistics Canada / Statistique Canada
+América do Norte,Estados Unidos,U.S. Census Bureau,United States Census Bureau
+América do Norte,México,INEGI,Instituto Nacional de Estadística y Geografía
